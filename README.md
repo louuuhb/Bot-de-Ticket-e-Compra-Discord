@@ -56,10 +56,5 @@ No código, ajuste:
 
 - `bot.py`: Código principal do bot.
 
-## Suporte
-
-Para dúvidas ou problemas, abra um ticket no bot ou entre em contato com o desenvolvedor.
-
-## Licença
 
 Este projeto é de uso pessoal. Não redistribua sem permissão.
